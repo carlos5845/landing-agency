@@ -37,7 +37,7 @@ export async function sendContactMessage(formData: {
     // 3. Configuración del correo
     const mailOptions = {
       from: `"${formData.name}" <${process.env.EMAIL_USER}>`,
-      to: "martinescarlos154@gmail.com",
+      to: "carlos0989x@gmail.com",
       replyTo: formData.email,
       subject: `Nuevo mensaje de contacto: ${formData.service}`,
       text: `

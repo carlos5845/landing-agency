@@ -257,8 +257,8 @@ function ContactFormContent() {
                     icon={<Mail />}
                     title="Escríbenos"
                     text="Nuestro equipo está listo para ayudarte."
-                    link="mailto:martinescarlos154@gmail.com"
-                    linkText="martinescarlos154@gmail.com"
+                    link="mailto:carlos0989x@gmail.com"
+                    linkText="carlos0989x@gmail.com"
                   />
 
                   <InfoBlock

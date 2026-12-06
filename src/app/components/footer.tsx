@@ -161,7 +161,7 @@ export default function Footer() {
 
                 <li className="flex gap-3">
                   <Mail className="w-4 h-4 text-primary mt-1" />
-                  <span>hello@statcont.agency</span>
+                  <span>carlos0989x@gmail.com</span>
                 </li>
               </ul>
             </div>
