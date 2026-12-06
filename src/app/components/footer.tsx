@@ -45,7 +45,7 @@ export default function Footer() {
 
                 <a
                   className="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all tooltip"
-                  href="https://wa.me/907930586"
+                  href="https://wa.me/51907930586"
                   target="_blank"
                   rel="noopener noreferrer"
                   title="WhatsApp 1"
@@ -54,7 +54,7 @@ export default function Footer() {
                 </a>
                 <a
                   className="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all tooltip"
-                  href="https://wa.me/944823275"
+                  href="https://wa.me/51944823275"
                   target="_blank"
                   rel="noopener noreferrer"
                   title="WhatsApp 2"

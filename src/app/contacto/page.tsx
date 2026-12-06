@@ -298,11 +298,11 @@ function ContactFormContent() {
                     />
                     <Social
                       icon={<MessageCircle />}
-                      href="https://wa.me/907930586"
+                      href="https://wa.me/51907930586"
                     />
                     <Social
                       icon={<MessageCircle />}
-                      href="https://wa.me/944823275"
+                      href="https://wa.me/51944823275"
                     />
                   </div>
                 </div>
